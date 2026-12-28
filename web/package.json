@@ -1,0 +1,13 @@
+{
+  "name": "dgxo-drive-web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node build.mjs && esbuild src/theme.ts --minify --target=es2022 --outfile=dist/assets/theme.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "^5.7.0"
+  }
+}

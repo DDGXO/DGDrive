@@ -1,0 +1,25 @@
+/data/
+/bin/
+web/node_modules/
+web/dist/*
+!web/dist/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+/data-demo/
+/screenshots/
+/assets/concepts/
+/assets/logo-b-final.png
+
+# Rahasia dan lingkungan lokal: jangan pernah masuk git.
+.env*
+!.env.example
+*.pem
+*.key
+# Arsip backup data (database + blob) tidak masuk git.
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*backup*/
+data-backup*/
